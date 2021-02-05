@@ -24,9 +24,13 @@ https://www.notion.so/API-849531aafe174b979e9ba8bd6984a0a0
 
 ### environment setup
 nodejs version : 14.15.4
+
 we use yarn package manager
-`yarn `
+
+run `yarn ` for installing dependencies 
+
 run `nodemon` command for development
+
 run `yarn start` command for deployment
 
 ### coding styles
